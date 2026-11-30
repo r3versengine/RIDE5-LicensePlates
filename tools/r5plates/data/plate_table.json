@@ -1,0 +1,4687 @@
+{
+ "version": 2,
+ "game": "RIDE 5",
+ "engine": "UE 4.27",
+ "game_fingerprint": {
+  "exe_size": 125919744
+ },
+ "bikes": {
+  "Aprilia_RS-250-2001": {
+   "chassis": "chassis003",
+   "verified": false,
+   "qa": "unresolved: plate found only on mechanics (unverified)",
+   "plate": {
+    "uv": [
+     0.5055,
+     0.8625,
+     0.6409,
+     0.9979
+    ],
+    "rotate_cw": 180,
+    "mirrored": false,
+    "material": [
+     "mat_mechanics003_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Aprilia_RS-250-2001_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis003/textures/livery003_001_d"
+    },
+    {
+     "row": "CH_Aprilia_RS-250-2001_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis003/textures/livery003_002_d"
+    },
+    {
+     "row": "CH_Aprilia_RS-250-2001_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis003/textures/livery003_003_d"
+    }
+   ]
+  },
+  "Aprilia_RS-660-2021": {
+   "chassis": "chassis024",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9219,
+     0.9227,
+     0.9969,
+     0.9978
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_024_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Aprilia_RS-660-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis024/textures/livery024_001_d"
+    },
+    {
+     "row": "CH_Aprilia_RS-660-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis024/textures/livery024_002_d"
+    },
+    {
+     "row": "CH_Aprilia_RS-660-2021_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis024/textures/livery024_003_d"
+    }
+   ]
+  },
+  "Aprilia_RSV-1000-R-2003": {
+   "chassis": "chassis005",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0012,
+     0.0015,
+     0.1042,
+     0.1045
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_005_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Aprilia_RSV-1000-R-2003_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis005/textures/livery005_001_d"
+    },
+    {
+     "row": "CH_Aprilia_RSV-1000-R-2003_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis005/textures/livery005_002_d"
+    }
+   ]
+  },
+  "Aprilia_RSV-1000-R-2009": {
+   "chassis": "chassis006",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.2272,
+     0.8792,
+     0.3836,
+     0.9942
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_006_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Aprilia_RSV-1000-R-2009_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis006/textures/livery006_001_d"
+    },
+    {
+     "row": "CH_Aprilia_RSV-1000-R-2009_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis006/textures/livery006_002_d"
+    },
+    {
+     "row": "CH_Aprilia_RSV-1000-R-2009_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis006/textures/livery006_003_d"
+    }
+   ]
+  },
+  "Aprilia_RSV-1000-Tuono-2004": {
+   "chassis": "chassis008",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0012,
+     0.0015,
+     0.1042,
+     0.1045
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_008_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Aprilia_RSV-1000-Tuono-2004_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis008/textures/livery008_001_d"
+    },
+    {
+     "row": "CH_Aprilia_RSV-1000-Tuono-2004_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis008/textures/livery008_002_d"
+    }
+   ]
+  },
+  "Aprilia_RSV4-Factory-1100-2019": {
+   "chassis": "chassis014",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.3754,
+     0.7339,
+     0.4692,
+     0.8299
+    ],
+    "rotate_cw": 180,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_014_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Aprilia_RSV4-Factory-1100-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis014/textures/livery014_001_d"
+    }
+   ]
+  },
+  "Aprilia_RSV4-Factory-E5-2021": {
+   "chassis": "chassis026",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8903,
+     0.8836,
+     0.9965,
+     0.9893
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_026_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Aprilia_RSV4-Factory-E5-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis026/textures/livery026_001_d"
+    },
+    {
+     "row": "CH_Aprilia_RSV4-Factory-E5-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis026/textures/livery026_002_d"
+    }
+   ]
+  },
+  "Aprilia_RSV4-R-2010": {
+   "chassis": "chassis011",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8903,
+     0.8836,
+     0.9965,
+     0.9893
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_011_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Aprilia_RSV4-R-2010_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis011/textures/livery011_001_d"
+    },
+    {
+     "row": "CH_Aprilia_RSV4-R-2010_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis011/textures/livery011_002_d"
+    }
+   ]
+  },
+  "Aprilia_RSV4-RF-2018": {
+   "chassis": "chassis013",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.2061,
+     0.3751,
+     0.3038,
+     0.4705
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_013_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Aprilia_RSV4-RF-2018_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis013/textures/livery013_001_d"
+    }
+   ]
+  },
+  "Aprilia_RSV4-X-trenta-2022": {
+   "chassis": "chassis032",
+   "verified": false,
+   "qa": "no_mesh: homologation032 not in any pak (Aprilia RSV4 X-trenta 2022)",
+   "plate": null,
+   "liveries": [
+    {
+     "row": "CH_Aprilia_RSV4-X-trenta-2022_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis032/textures/livery032_001_d"
+    }
+   ]
+  },
+  "Aprilia_Tuono-660-2021": {
+   "chassis": "chassis029",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9212,
+     0.9214,
+     0.9966,
+     0.9969
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_029_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Aprilia_Tuono-660-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis029/textures/livery029_001_d"
+    },
+    {
+     "row": "CH_Aprilia_Tuono-660-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis029/textures/livery029_002_d"
+    },
+    {
+     "row": "CH_Aprilia_Tuono-660-2021_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis029/textures/livery029_003_d"
+    }
+   ]
+  },
+  "Aprilia_Tuono-V4-1100-Factory-2019": {
+   "chassis": "chassis018",
+   "verified": false,
+   "qa": "wrong_rotation: stock German plate appears upside-down after de-rotation (rot 180 computed) -> real rot probably 0; check in-game",
+   "plate": {
+    "uv": [
+     0.8734,
+     0.2574,
+     0.9845,
+     0.3711
+    ],
+    "rotate_cw": 180,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_018_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Aprilia_Tuono-V4-1100-Factory-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis018/textures/livery018_001_d"
+    }
+   ]
+  },
+  "Aprilia_Tuono-V4-Factory-E5-2021": {
+   "chassis": "chassis030",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8903,
+     0.8836,
+     0.9965,
+     0.9893
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_030_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Aprilia_Tuono-V4-Factory-E5-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis030/textures/livery030_001_d"
+    }
+   ]
+  },
+  "Bimota_BB3-2014": {
+   "chassis": "chassis091",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.422,
+     0.0083,
+     0.4861,
+     0.0724
+    ],
+    "rotate_cw": 180,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_091_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Bimota_BB3-2014_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis091/textures/livery091_001_d"
+    },
+    {
+     "row": "CH_Bimota_BB3-2014_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis091/textures/livery091_002_d"
+    }
+   ]
+  },
+  "Bimota_Tesi-H2-2021": {
+   "chassis": "chassis093",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.6076,
+     0.6669,
+     0.6735,
+     0.7328
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_093_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Bimota_Tesi-H2-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis093/textures/livery093_001_d"
+    },
+    {
+     "row": "CH_Bimota_Tesi-H2-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis093/textures/livery093_002_d"
+    }
+   ]
+  },
+  "BMW_HP2-Sport-Motorsport-Special-Edition-2010": {
+   "chassis": "chassis051",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.658,
+     0.1275,
+     0.7417,
+     0.2111
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_051_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_BMW_HP2-Sport-Motorsport-Special-Edition-2010_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis051/textures/livery051_001_d"
+    }
+   ]
+  },
+  "BMW_M-1000-RR-2021": {
+   "chassis": "chassis056",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.854,
+     0.6775,
+     0.9622,
+     0.7855
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_056_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_BMW_M-1000-RR-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis056/textures/livery056_001_d"
+    }
+   ]
+  },
+  "BMW_M-1000-RR-2023": {
+   "chassis": "chassis066",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.3471,
+     0.0082,
+     0.4368,
+     0.1017
+    ],
+    "rotate_cw": 180,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_066"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_BMW_M-1000-RR-2023_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis066/textures/livery066_001_d"
+    }
+   ]
+  },
+  "BMW_R-1250-R-2019": {
+   "chassis": "chassis052",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0064,
+     0.9068,
+     0.0952,
+     0.9957
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_052_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_BMW_R-1250-R-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis052/textures/livery052_001_d"
+    },
+    {
+     "row": "CH_BMW_R-1250-R-2019_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis052/textures/livery052_002_d"
+    },
+    {
+     "row": "CH_BMW_R-1250-R-2019_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis052/textures/livery052_003_d"
+    }
+   ]
+  },
+  "BMW_S-1000-R-2020": {
+   "chassis": "chassis065",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.2138,
+     0.1836,
+     0.3071,
+     0.2782
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_065_002"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_BMW_S-1000-R-2020_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis065/textures/livery065_001_d"
+    },
+    {
+     "row": "CH_BMW_S-1000-R-2020_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis065/textures/livery065_002_d"
+    },
+    {
+     "row": "CH_BMW_S-1000-R-2020_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis065/textures/livery065_003_d"
+    }
+   ]
+  },
+  "BMW_S-1000-R-2021": {
+   "chassis": "chassis057",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.1158,
+     0.3905,
+     0.2641,
+     0.5378
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_057_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_BMW_S-1000-R-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis057/textures/livery057_001_d"
+    },
+    {
+     "row": "CH_BMW_S-1000-R-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis057/textures/livery057_002_d"
+    }
+   ]
+  },
+  "BMW_S-1000-RR-2008": {
+   "chassis": "chassis059",
+   "verified": false,
+   "qa": "unresolved: mechanics candidate (unverified)",
+   "plate": {
+    "uv": [
+     0.627,
+     0.5245,
+     0.6705,
+     0.5701
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_mechanics059_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_BMW_S-1000-RR-2008_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis059/textures/livery059_001_d"
+    }
+   ]
+  },
+  "BMW_S-1000-RR-2015": {
+   "chassis": "chassis060",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.2138,
+     0.1836,
+     0.3071,
+     0.2782
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_060_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_BMW_S-1000-RR-2015_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis060/textures/livery060_001_d"
+    },
+    {
+     "row": "CH_BMW_S-1000-RR-2015_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis060/textures/livery060_002_d"
+    },
+    {
+     "row": "CH_BMW_S-1000-RR-2015_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis060/textures/livery060_003_d"
+    }
+   ]
+  },
+  "BMW_S-1000-RR-2019": {
+   "chassis": "chassis053",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.1973,
+     0.6642,
+     0.3404,
+     0.8071
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_053_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_BMW_S-1000-RR-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis053/textures/livery053_001_d"
+    },
+    {
+     "row": "CH_BMW_S-1000-RR-2019_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis053/textures/livery053_002_d"
+    }
+   ]
+  },
+  "Ducati_1098R-2008": {
+   "chassis": "chassis125",
+   "verified": false,
+   "qa": "no_plate_found: no plate-like part",
+   "plate": null,
+   "liveries": [
+    {
+     "row": "CH_Ducati_1098R-2008_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis125/textures/livery125_001_d"
+    }
+   ]
+  },
+  "Ducati_1299-Panigale-S-2017": {
+   "chassis": "chassis129",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.4709,
+     0.8576,
+     0.5797,
+     0.9664
+    ],
+    "rotate_cw": 180,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_129_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_1299-Panigale-S-2017_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis129/textures/livery129_001_d"
+    }
+   ]
+  },
+  "Ducati_1299-Superleggera-2017": {
+   "chassis": "chassis149",
+   "verified": false,
+   "qa": "wrong_part: unnamed slots (material_2); crop shows livery paint, not plate",
+   "plate": {
+    "uv": [
+     0.0068,
+     0.6479,
+     0.0762,
+     0.7163
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "material_2"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_1299-Superleggera-2017_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis149/textures/livery149_001_d"
+    }
+   ]
+  },
+  "Ducati_748-1998": {
+   "chassis": "chassis136",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.5994,
+     0.3139,
+     0.6832,
+     0.3977
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_136_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_748-1998_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis136/textures/livery136_001_d"
+    },
+    {
+     "row": "CH_Ducati_748-1998_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis136/textures/livery136_002_d"
+    }
+   ]
+  },
+  "Ducati_888-SP5-1993": {
+   "chassis": "chassis151",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8952,
+     0.893,
+     0.9959,
+     0.9936
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_151_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_888-SP5-1993_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis151/textures/livery151_001_d"
+    }
+   ]
+  },
+  "Ducati_916-1994": {
+   "chassis": "chassis152",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.5994,
+     0.3139,
+     0.6832,
+     0.3977
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_152_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_916-1994_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis152/textures/livery152_001_d"
+    }
+   ]
+  },
+  "Ducati_998R-2002": {
+   "chassis": "chassis137",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.5994,
+     0.3139,
+     0.6832,
+     0.3977
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_137_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_998R-2002_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis137/textures/livery137_001_d"
+    }
+   ]
+  },
+  "Ducati_999R-2006": {
+   "chassis": "chassis138",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0024,
+     0.5355,
+     0.08,
+     0.613
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_138_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_999R-2006_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis138/textures/livery138_001_d"
+    },
+    {
+     "row": "CH_Ducati_999R-2006_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis138/textures/livery138_002_d"
+    },
+    {
+     "row": "CH_Ducati_999R-2006_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis138/textures/livery138_003_d"
+    }
+   ]
+  },
+  "Ducati_Desmosedici-RR-2006": {
+   "chassis": "chassis139",
+   "verified": false,
+   "qa": "missing texture",
+   "plate": {
+    "uv": [
+     0.9184,
+     0.7738,
+     0.9884,
+     0.845
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_139_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_Desmosedici-RR-2006_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis139/textures/livery139_001_d"
+    }
+   ]
+  },
+  "Ducati_Hypermotard-950-2019": {
+   "chassis": "chassis141",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0237,
+     0.001,
+     0.1241,
+     0.1015
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_141_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_Hypermotard-950-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis141/textures/livery141_001_d"
+    }
+   ]
+  },
+  "Ducati_Monster-1200-S-2019": {
+   "chassis": "chassis142",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.4844,
+     0.151,
+     0.6113,
+     0.2774
+    ],
+    "rotate_cw": 180,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_142_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_Monster-1200-S-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis142/textures/livery142_001_d"
+    },
+    {
+     "row": "CH_Ducati_Monster-1200-S-2019_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis142/textures/livery142_002_d"
+    }
+   ]
+  },
+  "Ducati_Monster-900-1993": {
+   "chassis": "chassis153",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.6616,
+     0.8665,
+     0.7824,
+     0.9872
+    ],
+    "rotate_cw": 270,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_153_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_Monster-900-1993_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis153/textures/livery153_001_d"
+    },
+    {
+     "row": "CH_Ducati_Monster-900-1993_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis153/textures/livery153_002_d"
+    },
+    {
+     "row": "CH_Ducati_Monster-900-1993_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis153/textures/livery153_003_d"
+    }
+   ]
+  },
+  "Ducati_Monster-Plus-2021": {
+   "chassis": "chassis155",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0034,
+     0.7445,
+     0.0681,
+     0.8092
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_155_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_Monster-Plus-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis155/textures/livery155_001_d"
+    },
+    {
+     "row": "CH_Ducati_Monster-Plus-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis155/textures/livery155_002_d"
+    },
+    {
+     "row": "CH_Ducati_Monster-Plus-2021_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis155/textures/livery155_003_d"
+    }
+   ]
+  },
+  "Ducati_Panigale-V2-2021": {
+   "chassis": "chassis156",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0116,
+     0.1402,
+     0.1363,
+     0.2649
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_156_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_Panigale-V2-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis156/textures/livery156_001_d"
+    },
+    {
+     "row": "CH_Ducati_Panigale-V2-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis156/textures/livery156_002_d"
+    }
+   ]
+  },
+  "Ducati_Panigale-V4-R-2019": {
+   "chassis": "chassis131",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.4843,
+     0.518,
+     0.583,
+     0.6167
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_131_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_Panigale-V4-R-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis131/textures/livery131_001_d"
+    }
+   ]
+  },
+  "Ducati_V4S-Naked-2020": {
+   "chassis": "chassis158",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0409,
+     0.8667,
+     0.1723,
+     0.9981
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_158_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_V4S-Naked-2020_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis158/textures/livery158_001_d"
+    },
+    {
+     "row": "CH_Ducati_V4S-Naked-2020_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis158/textures/livery158_002_d"
+    }
+   ]
+  },
+  "Ducati_V4-SP-2021": {
+   "chassis": "chassis160",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.915,
+     0.9113,
+     0.9975,
+     0.9937
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_160_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Ducati_V4-SP-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis160/textures/livery160_001_d"
+    }
+   ]
+  },
+  "Honda_CB-1000R-Black-Edition-2021": {
+   "chassis": "chassis246",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8238,
+     0.9064,
+     0.916,
+     0.9986
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_246_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_CB-1000R-Black-Edition-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis246/textures/livery246_001_d"
+    }
+   ]
+  },
+  "Honda_CB-1300-2003": {
+   "chassis": "chassis244",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.5586,
+     0.4916,
+     0.6367,
+     0.5697
+    ],
+    "rotate_cw": 180,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_244_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_CB-1300-2003_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis244/textures/livery244_001_d"
+    },
+    {
+     "row": "CH_Honda_CB-1300-2003_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis244/textures/livery244_002_d"
+    },
+    {
+     "row": "CH_Honda_CB-1300-2003_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis244/textures/livery244_003_d"
+    }
+   ]
+  },
+  "Honda_CB600F-Hornet-2006": {
+   "chassis": "chassis222",
+   "verified": false,
+   "qa": "unresolved: mechanics candidate (unverified)",
+   "plate": {
+    "uv": [
+     0.0023,
+     0.8369,
+     0.0708,
+     0.9148
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_mechanics222_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_CB600F-Hornet-2006_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis222/textures/livery222_001_d"
+    },
+    {
+     "row": "CH_Honda_CB600F-Hornet-2006_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis222/textures/livery222_002_d"
+    },
+    {
+     "row": "CH_Honda_CB600F-Hornet-2006_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis222/textures/livery222_003_d"
+    }
+   ]
+  },
+  "Honda_CBR-1000RR-Fireblade-2005": {
+   "chassis": "chassis209",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0104,
+     0.2078,
+     0.0943,
+     0.2916
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_209_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_CBR-1000RR-Fireblade-2005_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis209/textures/livery209_001_d"
+    },
+    {
+     "row": "CH_Honda_CBR-1000RR-Fireblade-2005_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis209/textures/livery209_002_d"
+    },
+    {
+     "row": "CH_Honda_CBR-1000RR-Fireblade-2005_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis209/textures/livery209_003_d"
+    }
+   ]
+  },
+  "Honda_CBR-1000RR-Fireblade-2008": {
+   "chassis": "chassis211",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.4203,
+     0.8248,
+     0.5288,
+     0.9333
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_211_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_CBR-1000RR-Fireblade-2008_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis211/textures/livery211_001_d"
+    },
+    {
+     "row": "CH_Honda_CBR-1000RR-Fireblade-2008_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis211/textures/livery211_002_d"
+    }
+   ]
+  },
+  "Honda_CBR-1000RR-Fireblade-SP-2015": {
+   "chassis": "chassis207",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9167,
+     0.0243,
+     0.9845,
+     0.0921
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_207_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_CBR-1000RR-Fireblade-SP-2015_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis207/textures/livery207_001_d"
+    },
+    {
+     "row": "CH_Honda_CBR-1000RR-Fireblade-SP-2015_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis207/textures/livery207_002_d"
+    }
+   ]
+  },
+  "Honda_CBR-1000RR-Fireblade-SP-2019": {
+   "chassis": "chassis235",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0032,
+     0.1109,
+     0.095,
+     0.2026
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_235_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_CBR-1000RR-Fireblade-SP-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis235/textures/livery235_001_d"
+    }
+   ]
+  },
+  "Honda_CBR-1000-RR-R-Fireblade-2020": {
+   "chassis": "chassis203",
+   "verified": false,
+   "qa": "no_plate_found: no plate-like part",
+   "plate": null,
+   "liveries": [
+    {
+     "row": "CH_Honda_CBR-1000-RR-R-Fireblade-2020_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis203/textures/livery203_001_d"
+    },
+    {
+     "row": "CH_Honda_CBR-1000-RR-R-Fireblade-2020_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis203/textures/livery203_002_d"
+    }
+   ]
+  },
+  "Honda_CBR600RR-2005": {
+   "chassis": "chassis215",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8903,
+     0.8836,
+     0.9965,
+     0.9893
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_215_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_CBR600RR-2005_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis215/textures/livery215_001_d"
+    },
+    {
+     "row": "CH_Honda_CBR600RR-2005_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis215/textures/livery215_002_d"
+    },
+    {
+     "row": "CH_Honda_CBR600RR-2005_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis215/textures/livery215_003_d"
+    }
+   ]
+  },
+  "Honda_CBR600RR-2009": {
+   "chassis": "chassis206",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.6355,
+     0.7483,
+     0.7307,
+     0.8435
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_206_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_CBR600RR-2009_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis206/textures/livery206_001_d"
+    },
+    {
+     "row": "CH_Honda_CBR600RR-2009_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis206/textures/livery206_002_d"
+    },
+    {
+     "row": "CH_Honda_CBR600RR-2009_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis206/textures/livery206_003_d"
+    }
+   ]
+  },
+  "Honda_CBR600RR-2018": {
+   "chassis": "chassis217",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.4889,
+     0.0061,
+     0.6227,
+     0.1399
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_1_217_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_CBR600RR-2018_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis217/textures/livery217_001_d"
+    },
+    {
+     "row": "CH_Honda_CBR600RR-2018_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis217/textures/livery217_002_d"
+    }
+   ]
+  },
+  "Honda_CBR-600RR-HRC-2021": {
+   "chassis": "chassis251",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9013,
+     0.234,
+     0.9581,
+     0.2908
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_251_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_CBR-600RR-HRC-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis251/textures/livery251_001_d"
+    }
+   ]
+  },
+  "Honda_CBR900RR-Fireblade-1992": {
+   "chassis": "chassis219",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0031,
+     0.8923,
+     0.1066,
+     0.9959
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_219_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_CBR900RR-Fireblade-1992_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis219/textures/livery219_001_d"
+    },
+    {
+     "row": "CH_Honda_CBR900RR-Fireblade-1992_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis219/textures/livery219_002_d"
+    },
+    {
+     "row": "CH_Honda_CBR900RR-Fireblade-1992_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis219/textures/livery219_003_d"
+    }
+   ]
+  },
+  "Honda_NR750-1992": {
+   "chassis": "chassis224",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.6768,
+     0.0206,
+     0.7726,
+     0.1164
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_224_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_NR750-1992_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis224/textures/livery224_001_d"
+    }
+   ]
+  },
+  "Honda_NS-400R-1985": {
+   "chassis": "chassis225",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0291,
+     0.6099,
+     0.1238,
+     0.7046
+    ],
+    "rotate_cw": 270,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_225_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_NS-400R-1985_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis225/textures/livery225_001_d"
+    },
+    {
+     "row": "CH_Honda_NS-400R-1985_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis225/textures/livery225_002_d"
+    }
+   ]
+  },
+  "Honda_NSR-250R-1995": {
+   "chassis": "chassis227",
+   "verified": false,
+   "qa": "unresolved: mechanics candidate (unverified)",
+   "plate": {
+    "uv": [
+     0.4726,
+     0.3772,
+     0.5341,
+     0.4342
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_mechanics227_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_NSR-250R-1995_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis227/textures/livery227_001_d"
+    },
+    {
+     "row": "CH_Honda_NSR-250R-1995_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis227/textures/livery227_002_d"
+    },
+    {
+     "row": "CH_Honda_NSR-250R-1995_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis227/textures/livery227_003_d"
+    }
+   ]
+  },
+  "Honda_RC-213-V-S-2015": {
+   "chassis": "chassis228",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8857,
+     0.4917,
+     0.9915,
+     0.5976
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_228_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_RC-213-V-S-2015_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis228/textures/livery228_001_d"
+    }
+   ]
+  },
+  "Honda_RVF750-RC45-1994": {
+   "chassis": "chassis229",
+   "verified": false,
+   "qa": "wrong_part: thin strip, not a plate",
+   "plate": {
+    "uv": [
+     0.7096,
+     0.2819,
+     0.7545,
+     0.3269
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_229_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_RVF750-RC45-1994_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis229/textures/livery229_001_d"
+    }
+   ]
+  },
+  "Honda_VFR750R-RC30-1988": {
+   "chassis": "chassis230",
+   "verified": false,
+   "qa": "unresolved: mechanics candidate (unverified)",
+   "plate": {
+    "uv": [
+     0.2668,
+     0.2593,
+     0.3086,
+     0.3054
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_mechanics230_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_VFR750R-RC30-1988_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis230/textures/livery230_001_d"
+    }
+   ]
+  },
+  "Honda_VTR1000-SP1-2001": {
+   "chassis": "chassis231",
+   "verified": false,
+   "qa": "unresolved: mechanics candidate (unverified)",
+   "plate": {
+    "uv": [
+     0.3383,
+     0.5485,
+     0.4217,
+     0.5945
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_mechanics231_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_VTR1000-SP1-2001_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis231/textures/livery231_001_d"
+    },
+    {
+     "row": "CH_Honda_VTR1000-SP1-2001_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis231/textures/livery231_002_d"
+    },
+    {
+     "row": "CH_Honda_VTR1000-SP1-2001_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis231/textures/livery231_003_d"
+    }
+   ]
+  },
+  "Honda_VTR1000-SP2-2006": {
+   "chassis": "chassis240",
+   "verified": false,
+   "qa": "unresolved: mechanics candidate (unverified)",
+   "plate": {
+    "uv": [
+     0.3062,
+     0.1231,
+     0.3702,
+     0.1651
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_mechanics240_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Honda_VTR1000-SP2-2006_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis240/textures/livery240_001_d"
+    },
+    {
+     "row": "CH_Honda_VTR1000-SP2-2006_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis240/textures/livery240_002_d"
+    },
+    {
+     "row": "CH_Honda_VTR1000-SP2-2006_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis240/textures/livery240_003_d"
+    }
+   ]
+  },
+  "Italjet_Dragster-200-CC-2022": {
+   "chassis": "chassis420",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.6002,
+     0.1484,
+     0.7204,
+     0.2686
+    ],
+    "rotate_cw": 270,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_420_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Italjet_Dragster-200-CC-2022_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis420/textures/livery420_001_d"
+    },
+    {
+     "row": "CH_Italjet_Dragster-200-CC-2022_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis420/textures/livery420_002_d"
+    },
+    {
+     "row": "CH_Italjet_Dragster-200-CC-2022_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis420/textures/livery420_003_d"
+    }
+   ]
+  },
+  "Kawasaki_GPZ-900R-Ninja-1989": {
+   "chassis": "chassis301",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8071,
+     0.8608,
+     0.9326,
+     0.9863
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_301_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_GPZ-900R-Ninja-1989_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis301/textures/livery301_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_GPZ-900R-Ninja-1989_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis301/textures/livery301_002_d"
+    },
+    {
+     "row": "CH_Kawasaki_GPZ-900R-Ninja-1989_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis301/textures/livery301_003_d"
+    }
+   ]
+  },
+  "Kawasaki_KZ1000R-1982": {
+   "chassis": "chassis325",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.7813,
+     0.8968,
+     0.8712,
+     0.9867
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_325_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_KZ1000R-1982_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis325/textures/livery325_001_d"
+    }
+   ]
+  },
+  "Kawasaki_Ninja-H2-2019": {
+   "chassis": "chassis305",
+   "verified": false,
+   "qa": "wrong_part: mechanics candidate checked: not a plate",
+   "plate": {
+    "uv": [
+     0.0278,
+     0.1358,
+     0.0641,
+     0.1693
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_mechanics305_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Ninja-H2-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis305/textures/livery305_001_d"
+    }
+   ]
+  },
+  "Kawasaki_Ninja-H2R-2019": {
+   "chassis": "chassis306",
+   "verified": false,
+   "qa": "wrong_part: unnamed slots (material_2); not a plate",
+   "plate": {
+    "uv": [
+     0.0068,
+     0.6479,
+     0.0762,
+     0.7163
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "material_2"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Ninja-H2R-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis306/textures/livery306_001_d"
+    }
+   ]
+  },
+  "Kawasaki_Ninja-ZX-10R-2004": {
+   "chassis": "chassis331",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.4676,
+     0.0077,
+     0.639,
+     0.1791
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_331_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-10R-2004_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis331/textures/livery331_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-10R-2004_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis331/textures/livery331_002_d"
+    },
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-10R-2004_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis331/textures/livery331_003_d"
+    }
+   ]
+  },
+  "Kawasaki_Ninja-ZX-10R-2006": {
+   "chassis": "chassis307",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.6091,
+     0.8947,
+     0.7121,
+     0.9977
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_307_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-10R-2006_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis307/textures/livery307_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-10R-2006_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis307/textures/livery307_002_d"
+    }
+   ]
+  },
+  "Kawasaki_Ninja-ZX-10R-2008": {
+   "chassis": "chassis308",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0054,
+     0.0032,
+     0.1031,
+     0.0986
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_308_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-10R-2008_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis308/textures/livery308_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-10R-2008_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis308/textures/livery308_002_d"
+    }
+   ]
+  },
+  "Kawasaki_Ninja-ZX-10R-30th-Anniversary-2015": {
+   "chassis": "chassis324",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0018,
+     0.91,
+     0.09,
+     0.9984
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_324_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-10R-30th-Anniversary-2015_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis324/textures/livery324_001_d"
+    }
+   ]
+  },
+  "Kawasaki_Ninja-ZX-10RR-2019": {
+   "chassis": "chassis334",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0049,
+     0.8903,
+     0.1053,
+     0.9908
+    ],
+    "rotate_cw": 270,
+    "mirrored": false,
+    "material": [
+     "mat_livery_1_334_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-10RR-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis334/textures/livery334_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-10RR-2019_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis334/textures/livery334_002_d"
+    }
+   ]
+  },
+  "Kawasaki_Ninja-ZX-10RR-2021": {
+   "chassis": "chassis344",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.813,
+     0.5416,
+     0.8778,
+     0.6063
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_344_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-10RR-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis344/textures/livery344_001_d"
+    }
+   ]
+  },
+  "Kawasaki_Ninja-ZX-6R-2004": {
+   "chassis": "chassis311",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.7096,
+     0.1724,
+     0.8111,
+     0.2739
+    ],
+    "rotate_cw": 180,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_311_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-6R-2004_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis311/textures/livery311_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-6R-2004_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis311/textures/livery311_002_d"
+    },
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-6R-2004_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis311/textures/livery311_003_d"
+    }
+   ]
+  },
+  "Kawasaki_Ninja-ZX-6R-2005": {
+   "chassis": "chassis337",
+   "verified": false,
+   "qa": "unresolved: mechanics candidate (unverified)",
+   "plate": {
+    "uv": [
+     0.5549,
+     0.8014,
+     0.6163,
+     0.891
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_mechanics337_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-6R-2005_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis337/textures/livery337_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-6R-2005_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis337/textures/livery337_002_d"
+    }
+   ]
+  },
+  "Kawasaki_Ninja-ZX-6R-2008": {
+   "chassis": "chassis314",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.2767,
+     0.2043,
+     0.3619,
+     0.2895
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_314_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-6R-2008_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis314/textures/livery314_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-6R-2008_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis314/textures/livery314_002_d"
+    },
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-6R-2008_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis314/textures/livery314_003_d"
+    }
+   ]
+  },
+  "Kawasaki_Ninja-ZX-6R-636-2014": {
+   "chassis": "chassis312",
+   "verified": false,
+   "qa": "unresolved: mechanics candidate (unverified)",
+   "plate": {
+    "uv": [
+     0.5086,
+     0.5733,
+     0.632,
+     0.6967
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_mechanics312_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-6R-636-2014_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis312/textures/livery312_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-6R-636-2014_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis312/textures/livery312_002_d"
+    }
+   ]
+  },
+  "Kawasaki_Ninja-ZX-6R-636-2019": {
+   "chassis": "chassis315",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.1179,
+     0.8566,
+     0.2371,
+     0.9757
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_315_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-6R-636-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis315/textures/livery315_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_Ninja-ZX-6R-636-2019_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis315/textures/livery315_002_d"
+    }
+   ]
+  },
+  "Kawasaki_Z1000-2006": {
+   "chassis": "chassis318",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0397,
+     0.3242,
+     0.1714,
+     0.4415
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_318_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Z1000-2006_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis318/textures/livery318_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_Z1000-2006_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis318/textures/livery318_002_d"
+    },
+    {
+     "row": "CH_Kawasaki_Z1000-2006_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis318/textures/livery318_003_d"
+    }
+   ]
+  },
+  "Kawasaki_Z1000-2014": {
+   "chassis": "chassis319",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0032,
+     0.7824,
+     0.0649,
+     0.844
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_319_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Z1000-2014_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis319/textures/livery319_001_d"
+    }
+   ]
+  },
+  "Kawasaki_Z900-2021": {
+   "chassis": "chassis347",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.1061,
+     0.4034,
+     0.1892,
+     0.4865
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_347_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Z900-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis347/textures/livery347_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_Z900-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis347/textures/livery347_002_d"
+    },
+    {
+     "row": "CH_Kawasaki_Z900-2021_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis347/textures/livery347_003_d"
+    }
+   ]
+  },
+  "Kawasaki_Zephyr-1100-1992": {
+   "chassis": "chassis321",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0015,
+     0.6903,
+     0.0959,
+     0.7843
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_321_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Zephyr-1100-1992_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis321/textures/livery321_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_Zephyr-1100-1992_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis321/textures/livery321_002_d"
+    },
+    {
+     "row": "CH_Kawasaki_Zephyr-1100-1992_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis321/textures/livery321_003_d"
+    }
+   ]
+  },
+  "Kawasaki_Z-H2-2020": {
+   "chassis": "chassis309",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.7545,
+     0.6937,
+     0.8536,
+     0.7928
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_309_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_Z-H2-2020_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis309/textures/livery309_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_Z-H2-2020_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis309/textures/livery309_002_d"
+    },
+    {
+     "row": "CH_Kawasaki_Z-H2-2020_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis309/textures/livery309_003_d"
+    }
+   ]
+  },
+  "Kawasaki_ZRX1200-R-2006": {
+   "chassis": "chassis322",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.682,
+     0.3177,
+     0.7841,
+     0.4198
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_322_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_ZRX1200-R-2006_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis322/textures/livery322_001_d"
+    }
+   ]
+  },
+  "Kawasaki_ZX-7RR-1996": {
+   "chassis": "chassis323",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0032,
+     0.0269,
+     0.1039,
+     0.1276
+    ],
+    "rotate_cw": 180,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_323_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_ZX-7RR-1996_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis323/textures/livery323_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_ZX-7RR-1996_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis323/textures/livery323_002_d"
+    }
+   ]
+  },
+  "Kawasaki_ZX-R-750-1989": {
+   "chassis": "chassis326",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9175,
+     0.8706,
+     0.9888,
+     0.9424
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_326_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_ZX-R-750-1989_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis326/textures/livery326_001_d"
+    },
+    {
+     "row": "CH_Kawasaki_ZX-R-750-1989_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis326/textures/livery326_002_d"
+    }
+   ]
+  },
+  "Kawasaki_ZZR-1400-2018": {
+   "chassis": "chassis327",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9211,
+     0.2209,
+     0.9896,
+     0.2895
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_327_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Kawasaki_ZZR-1400-2018_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis327/textures/livery327_001_d"
+    }
+   ]
+  },
+  "KTM_1190-RC8R-2014": {
+   "chassis": "chassis350",
+   "verified": false,
+   "qa": "unresolved: mechanics candidate (unverified)",
+   "plate": {
+    "uv": [
+     0.1075,
+     0.4574,
+     0.2063,
+     0.5583
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_mechanics350_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_KTM_1190-RC8R-2014_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis350/textures/livery350_001_d"
+    }
+   ]
+  },
+  "KTM_1290-Super-Duke-R-2019": {
+   "chassis": "chassis364",
+   "verified": false,
+   "qa": "wrong_part: conf 0.7, mirrored, small strip",
+   "plate": {
+    "uv": [
+     0.1886,
+     0.6297,
+     0.237,
+     0.6441
+    ],
+    "rotate_cw": 90,
+    "mirrored": true,
+    "material": [
+     "mat_livery_0_364_001"
+    ],
+    "confidence": 0.7
+   },
+   "liveries": [
+    {
+     "row": "CH_KTM_1290-Super-Duke-R-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis364/textures/livery364_001_d"
+    },
+    {
+     "row": "CH_KTM_1290-Super-Duke-R-2019_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis364/textures/livery364_002_d"
+    }
+   ]
+  },
+  "KTM_1290-Super-Duke-R-2021": {
+   "chassis": "chassis366",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8903,
+     0.8836,
+     0.9965,
+     0.9893
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_366_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_KTM_1290-Super-Duke-R-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis366/textures/livery366_001_d"
+    },
+    {
+     "row": "CH_KTM_1290-Super-Duke-R-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis366/textures/livery366_002_d"
+    }
+   ]
+  },
+  "KTM_890-Duke-R-2021": {
+   "chassis": "chassis368",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9165,
+     0.9163,
+     0.997,
+     0.9968
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_368_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_KTM_890-Duke-R-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis368/textures/livery368_001_d"
+    }
+   ]
+  },
+  "KTM_RC-8C-2023": {
+   "chassis": "chassis370",
+   "verified": false,
+   "qa": "no_mesh: homologation370 not in any pak (KTM RC 8C 2023)",
+   "plate": null,
+   "liveries": [
+    {
+     "row": "CH_KTM_RC-8C-2023_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis370/textures/livery370_001_d"
+    }
+   ]
+  },
+  "Mondial_Piega-2001": {
+   "chassis": "chassis539",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8122,
+     0.7117,
+     0.9064,
+     0.8059
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_539_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Mondial_Piega-2001_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis539/textures/livery539_001_d"
+    }
+   ]
+  },
+  "MV-Agusta_Brutale-1000-RR-2021": {
+   "chassis": "chassis482",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.881,
+     0.8735,
+     0.9941,
+     0.9862
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_482_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_Brutale-1000-RR-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis482/textures/livery482_001_d"
+    },
+    {
+     "row": "CH_MV-Agusta_Brutale-1000-RR-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis482/textures/livery482_002_d"
+    }
+   ]
+  },
+  "MV-Agusta_Brutale-1000-Serie-Oro-2019": {
+   "chassis": "chassis454",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8903,
+     0.8836,
+     0.9965,
+     0.9893
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_454_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_Brutale-1000-Serie-Oro-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis454/textures/livery454_001_d"
+    }
+   ]
+  },
+  "MV-Agusta_Brutale-1090-RR-2016": {
+   "chassis": "chassis452",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.4485,
+     0.8494,
+     0.5692,
+     0.9702
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_452_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_Brutale-1090-RR-2016_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis452/textures/livery452_001_d"
+    },
+    {
+     "row": "CH_MV-Agusta_Brutale-1090-RR-2016_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis452/textures/livery452_002_d"
+    },
+    {
+     "row": "CH_MV-Agusta_Brutale-1090-RR-2016_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis452/textures/livery452_003_d"
+    }
+   ]
+  },
+  "MV-Agusta_Brutale-800-RR-2021": {
+   "chassis": "chassis484",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8904,
+     0.8836,
+     0.9965,
+     0.9893
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_484_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_Brutale-800-RR-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis484/textures/livery484_001_d"
+    },
+    {
+     "row": "CH_MV-Agusta_Brutale-800-RR-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis484/textures/livery484_002_d"
+    }
+   ]
+  },
+  "MV-Agusta_F3-675-2019": {
+   "chassis": "chassis459",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9015,
+     0.9013,
+     0.9942,
+     0.994
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_459_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_F3-675-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis459/textures/livery459_001_d"
+    },
+    {
+     "row": "CH_MV-Agusta_F3-675-2019_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis459/textures/livery459_002_d"
+    }
+   ]
+  },
+  "MV-Agusta_F3-800-RR-2022": {
+   "chassis": "chassis488",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9015,
+     0.9013,
+     0.9942,
+     0.994
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_488_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_F3-800-RR-2022_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis488/textures/livery488_001_d"
+    },
+    {
+     "row": "CH_MV-Agusta_F3-800-RR-2022_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis488/textures/livery488_002_d"
+    }
+   ]
+  },
+  "MV-Agusta_F4-1000-Mamba-2006": {
+   "chassis": "chassis463",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9106,
+     0.1663,
+     0.9917,
+     0.2469
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_1_463_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_F4-1000-Mamba-2006_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis463/textures/livery463_001_d"
+    }
+   ]
+  },
+  "MV-Agusta_F4-1000S-2006": {
+   "chassis": "chassis466",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9111,
+     0.1663,
+     0.9919,
+     0.247
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_466_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_F4-1000S-2006_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis466/textures/livery466_001_d"
+    },
+    {
+     "row": "CH_MV-Agusta_F4-1000S-2006_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis466/textures/livery466_002_d"
+    }
+   ]
+  },
+  "MV-Agusta_F4-1000-Tamburini-2006": {
+   "chassis": "chassis461",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9111,
+     0.1663,
+     0.9919,
+     0.247
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_461_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_F4-1000-Tamburini-2006_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis461/textures/livery461_001_d"
+    }
+   ]
+  },
+  "MV-Agusta_F4-2019": {
+   "chassis": "chassis471",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.3201,
+     0.8265,
+     0.403,
+     0.9094
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_471_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_F4-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis471/textures/livery471_001_d"
+    },
+    {
+     "row": "CH_MV-Agusta_F4-2019_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis471/textures/livery471_002_d"
+    }
+   ]
+  },
+  "MV-Agusta_F4-750-1998": {
+   "chassis": "chassis467",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9111,
+     0.1663,
+     0.9919,
+     0.247
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_467_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_F4-750-1998_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis467/textures/livery467_001_d"
+    }
+   ]
+  },
+  "MV-Agusta_F4-RR-2019": {
+   "chassis": "chassis476",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.3201,
+     0.8265,
+     0.403,
+     0.9094
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_476_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_F4-RR-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis476/textures/livery476_001_d"
+    },
+    {
+     "row": "CH_MV-Agusta_F4-RR-2019_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis476/textures/livery476_002_d"
+    }
+   ]
+  },
+  "MV-Agusta_F4-RR-312-1078-2009": {
+   "chassis": "chassis462",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9111,
+     0.1663,
+     0.9919,
+     0.247
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_462_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_F4-RR-312-1078-2009_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis462/textures/livery462_001_d"
+    },
+    {
+     "row": "CH_MV-Agusta_F4-RR-312-1078-2009_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis462/textures/livery462_002_d"
+    }
+   ]
+  },
+  "MV-Agusta_Rivale-800cc-2016": {
+   "chassis": "chassis474",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.4521,
+     0.7694,
+     0.5358,
+     0.8464
+    ],
+    "rotate_cw": 270,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_474_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_Rivale-800cc-2016_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis474/textures/livery474_001_d"
+    },
+    {
+     "row": "CH_MV-Agusta_Rivale-800cc-2016_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis474/textures/livery474_002_d"
+    },
+    {
+     "row": "CH_MV-Agusta_Rivale-800cc-2016_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis474/textures/livery474_003_d"
+    }
+   ]
+  },
+  "MV-Agusta_Rush-1000-2021": {
+   "chassis": "chassis486",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.881,
+     0.8735,
+     0.9941,
+     0.9862
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_486_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_Rush-1000-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis486/textures/livery486_001_d"
+    }
+   ]
+  },
+  "MV-Agusta_RVS-1-2018": {
+   "chassis": "chassis481",
+   "verified": false,
+   "qa": "wrong_part: black shape (BC7)",
+   "plate": {
+    "uv": [
+     0.7188,
+     0.8389,
+     0.7905,
+     0.9346
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_481_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_RVS-1-2018_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis481/textures/livery481_001_d"
+    }
+   ]
+  },
+  "MV-Agusta_Superveloce-1000-Serie-Oro-2023": {
+   "chassis": "chassis489",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.13,
+     0.057,
+     0.2178,
+     0.1445
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_489_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_Superveloce-1000-Serie-Oro-2023_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis489/textures/livery489_001_d"
+    }
+   ]
+  },
+  "MV-Agusta_Superveloce-800-2021": {
+   "chassis": "chassis487",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.5611,
+     0.8794,
+     0.6742,
+     0.992
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_487_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_MV-Agusta_Superveloce-800-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis487/textures/livery487_001_d"
+    },
+    {
+     "row": "CH_MV-Agusta_Superveloce-800-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis487/textures/livery487_002_d"
+    }
+   ]
+  },
+  "Norton_V4SV-2021": {
+   "chassis": "chassis493",
+   "verified": false,
+   "qa": "no_plate_found: no plate-like part",
+   "plate": null,
+   "liveries": [
+    {
+     "row": "CH_Norton_V4SV-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis493/textures/livery493_001_d"
+    }
+   ]
+  },
+  "Paton_S1-R-Lightweight-Race-Edition-2019": {
+   "chassis": "chassis499",
+   "verified": false,
+   "qa": "wrong_part: mechanics candidate checked: not a plate",
+   "plate": {
+    "uv": [
+     0.1633,
+     0.3893,
+     0.265,
+     0.491
+    ],
+    "rotate_cw": 270,
+    "mirrored": false,
+    "material": [
+     "mat_mechanics499_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Paton_S1-R-Lightweight-Race-Edition-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis499/textures/livery499_001_d"
+    }
+   ]
+  },
+  "Suter_500-mmx-2017": {
+   "chassis": "chassis510",
+   "verified": false,
+   "qa": "wrong_part: unnamed slots (material_2); livery paint",
+   "plate": {
+    "uv": [
+     0.0068,
+     0.6479,
+     0.0762,
+     0.7163
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "material_2"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Suter_500-mmx-2017_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis510/textures/livery510_001_d"
+    }
+   ]
+  },
+  "Suzuki_GSX1100S-Katana-1981": {
+   "chassis": "chassis520",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.5224,
+     0.3826,
+     0.6037,
+     0.4638
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_520_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX1100S-Katana-1981_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis520/textures/livery520_001_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-R-1000-2003": {
+   "chassis": "chassis525",
+   "verified": false,
+   "qa": "no_plate_found: no plate-like part",
+   "plate": null,
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-R-1000-2003_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis525/textures/livery525_001_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-1000-2003_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis525/textures/livery525_002_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-1000-2003_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis525/textures/livery525_003_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-R-1000-2007": {
+   "chassis": "chassis528",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8567,
+     0.8516,
+     0.9166,
+     0.9115
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_528_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-R-1000-2007_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis528/textures/livery528_001_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-1000-2007_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis528/textures/livery528_002_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-1000-2007_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis528/textures/livery528_003_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-R-1000-2014": {
+   "chassis": "chassis534",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.85,
+     0.5393,
+     0.9045,
+     0.5928
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_534_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-R-1000-2014_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis534/textures/livery534_001_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-1000-2014_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis534/textures/livery534_002_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-R-1000-2019": {
+   "chassis": "chassis519",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0062,
+     0.2435,
+     0.1002,
+     0.3378
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_519_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-R-1000-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis519/textures/livery519_001_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-R-1000-K5-2005": {
+   "chassis": "chassis561",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9419,
+     0.9389,
+     0.9977,
+     0.9947
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_561_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-R-1000-K5-2005_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis561/textures/livery561_001_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-1000-K5-2005_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis561/textures/livery561_002_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-1000-K5-2005_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis561/textures/livery561_003_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-R-1000R-2019": {
+   "chassis": "chassis518",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0062,
+     0.2434,
+     0.1002,
+     0.3376
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_518_003"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-R-1000R-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis518/textures/livery518_001_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-1000R-2019_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis518/textures/livery518_002_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-1000R-2019_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis518/textures/livery518_003_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-R-600-2005": {
+   "chassis": "chassis544",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0251,
+     0.7383,
+     0.123,
+     0.8361
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_544_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-R-600-2005_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis544/textures/livery544_001_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-600-2005_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis544/textures/livery544_002_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-600-2005_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis544/textures/livery544_003_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-R-600-2009": {
+   "chassis": "chassis517",
+   "verified": false,
+   "qa": "no_plate_found: no plate-like part",
+   "plate": null,
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-R-600-2009_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis517/textures/livery517_001_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-600-2009_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis517/textures/livery517_002_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-R-600-2017": {
+   "chassis": "chassis516",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.5387,
+     0.0305,
+     0.6133,
+     0.1051
+    ],
+    "rotate_cw": 270,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_516_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-R-600-2017_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis516/textures/livery516_001_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-600-2017_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis516/textures/livery516_002_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-600-2017_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis516/textures/livery516_003_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-R-750-1985": {
+   "chassis": "chassis531",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0471,
+     0.1237,
+     0.1675,
+     0.2435
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_531_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-R-750-1985_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis531/textures/livery531_001_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-750-1985_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis531/textures/livery531_002_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-R-750RR-LE-1989": {
+   "chassis": "chassis533",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.4009,
+     0.6328,
+     0.4912,
+     0.7231
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_533_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-R-750RR-LE-1989_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis533/textures/livery533_001_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-R-750-SRAD-1998": {
+   "chassis": "chassis532",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.7375,
+     0.0302,
+     0.82,
+     0.1127
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_532_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-R-750-SRAD-1998_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis532/textures/livery532_001_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-750-SRAD-1998_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis532/textures/livery532_002_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-R-750-SRAD-1998_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis532/textures/livery532_003_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-S-1000-ABS-2018": {
+   "chassis": "chassis548",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8015,
+     0.8082,
+     0.9981,
+     0.9983
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_548_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-S-1000-ABS-2018_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis548/textures/livery548_001_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-S-1000-ABS-2018_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis548/textures/livery548_002_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-S-1000-ABS-2018_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis548/textures/livery548_003_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-S-1000-ABS-2021": {
+   "chassis": "chassis558",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.4997,
+     0.6295,
+     0.5782,
+     0.7054
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_558_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-S-1000-ABS-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis558/textures/livery558_001_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-S-1000-ABS-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis558/textures/livery558_002_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-S-1000-ABS-2021_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis558/textures/livery558_003_d"
+    }
+   ]
+  },
+  "Suzuki_GSX-S-750-ABS-2019": {
+   "chassis": "chassis526",
+   "verified": false,
+   "qa": "unresolved: mechanics candidate (unverified)",
+   "plate": {
+    "uv": [
+     0.3202,
+     0.5722,
+     0.3622,
+     0.6142
+    ],
+    "rotate_cw": 180,
+    "mirrored": false,
+    "material": [
+     "mat_mechanics526_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_GSX-S-750-ABS-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis526/textures/livery526_001_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-S-750-ABS-2019_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis526/textures/livery526_002_d"
+    },
+    {
+     "row": "CH_Suzuki_GSX-S-750-ABS-2019_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis526/textures/livery526_003_d"
+    }
+   ]
+  },
+  "Suzuki_Hayabusa-2021": {
+   "chassis": "chassis559",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9409,
+     0.5097,
+     0.9967,
+     0.5655
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_559_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_Hayabusa-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis559/textures/livery559_001_d"
+    },
+    {
+     "row": "CH_Suzuki_Hayabusa-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis559/textures/livery559_002_d"
+    }
+   ]
+  },
+  "Suzuki_Katana-2019": {
+   "chassis": "chassis540",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8903,
+     0.8836,
+     0.9965,
+     0.9893
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_540_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_Katana-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis540/textures/livery540_001_d"
+    },
+    {
+     "row": "CH_Suzuki_Katana-2019_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis540/textures/livery540_002_d"
+    }
+   ]
+  },
+  "Suzuki_RG-500-1987": {
+   "chassis": "chassis541",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8735,
+     0.0016,
+     0.9976,
+     0.1257
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_541_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_RG-500-1987_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis541/textures/livery541_001_d"
+    },
+    {
+     "row": "CH_Suzuki_RG-500-1987_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis541/textures/livery541_002_d"
+    }
+   ]
+  },
+  "Suzuki_RGV-250-1991": {
+   "chassis": "chassis542",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.2311,
+     0.6869,
+     0.317,
+     0.7728
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_542_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_RGV-250-1991_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis542/textures/livery542_001_d"
+    },
+    {
+     "row": "CH_Suzuki_RGV-250-1991_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis542/textures/livery542_002_d"
+    },
+    {
+     "row": "CH_Suzuki_RGV-250-1991_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis542/textures/livery542_003_d"
+    }
+   ]
+  },
+  "Suzuki_TL-1000-R-1998": {
+   "chassis": "chassis551",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9212,
+     0.9214,
+     0.9966,
+     0.9969
+    ],
+    "rotate_cw": 90,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_551_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Suzuki_TL-1000-R-1998_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis551/textures/livery551_001_d"
+    },
+    {
+     "row": "CH_Suzuki_TL-1000-R-1998_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis551/textures/livery551_002_d"
+    }
+   ]
+  },
+  "Triumph_Daytona-675R-2017": {
+   "chassis": "chassis580",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8903,
+     0.8836,
+     0.9965,
+     0.9893
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_580_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Triumph_Daytona-675R-2017_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis580/textures/livery580_001_d"
+    },
+    {
+     "row": "CH_Triumph_Daytona-675R-2017_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis580/textures/livery580_002_d"
+    },
+    {
+     "row": "CH_Triumph_Daytona-675R-2017_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis580/textures/livery580_003_d"
+    }
+   ]
+  },
+  "Triumph_Daytona-765-Moto2-2020": {
+   "chassis": "chassis581",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8903,
+     0.8836,
+     0.9965,
+     0.9893
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_581_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Triumph_Daytona-765-Moto2-2020_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis581/textures/livery581_001_d"
+    }
+   ]
+  },
+  "Triumph_Speed-Triple-1200-RR-2022": {
+   "chassis": "chassis596",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8903,
+     0.8836,
+     0.9965,
+     0.9893
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_596_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Triumph_Speed-Triple-1200-RR-2022_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis596/textures/livery596_001_d"
+    },
+    {
+     "row": "CH_Triumph_Speed-Triple-1200-RR-2022_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis596/textures/livery596_002_d"
+    }
+   ]
+  },
+  "Triumph_Speed-Triple-1200-RS-2021": {
+   "chassis": "chassis592",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8903,
+     0.8836,
+     0.9965,
+     0.9893
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_592_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Triumph_Speed-Triple-1200-RS-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis592/textures/livery592_001_d"
+    },
+    {
+     "row": "CH_Triumph_Speed-Triple-1200-RS-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis592/textures/livery592_002_d"
+    }
+   ]
+  },
+  "Triumph_Speed-Triple-2005": {
+   "chassis": "chassis588",
+   "verified": false,
+   "qa": "wrong_part: all 3 liveries show livery paint",
+   "plate": {
+    "uv": [
+     0.0208,
+     0.1172,
+     0.1635,
+     0.2739
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_588_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Triumph_Speed-Triple-2005_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis588/textures/livery588_001_d"
+    },
+    {
+     "row": "CH_Triumph_Speed-Triple-2005_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis588/textures/livery588_002_d"
+    },
+    {
+     "row": "CH_Triumph_Speed-Triple-2005_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis588/textures/livery588_003_d"
+    }
+   ]
+  },
+  "Triumph_Speed-Triple-955i-2004": {
+   "chassis": "chassis584",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0148,
+     0.3021,
+     0.1388,
+     0.426
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_584_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Triumph_Speed-Triple-955i-2004_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis584/textures/livery584_001_d"
+    },
+    {
+     "row": "CH_Triumph_Speed-Triple-955i-2004_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis584/textures/livery584_002_d"
+    },
+    {
+     "row": "CH_Triumph_Speed-Triple-955i-2004_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis584/textures/livery584_003_d"
+    }
+   ]
+  },
+  "Triumph_Speed-Triple-RS-2020": {
+   "chassis": "chassis585",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.684,
+     0.8363,
+     0.8358,
+     0.988
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_585_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Triumph_Speed-Triple-RS-2020_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis585/textures/livery585_001_d"
+    },
+    {
+     "row": "CH_Triumph_Speed-Triple-RS-2020_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis585/textures/livery585_002_d"
+    }
+   ]
+  },
+  "Triumph_Street-Triple-RS-2020": {
+   "chassis": "chassis591",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.3695,
+     0.0005,
+     0.4234,
+     0.0544
+    ],
+    "rotate_cw": 270,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_591_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Triumph_Street-Triple-RS-2020_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis591/textures/livery591_001_d"
+    },
+    {
+     "row": "CH_Triumph_Street-Triple-RS-2020_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis591/textures/livery591_002_d"
+    }
+   ]
+  },
+  "Triumph_Trident-660-2021": {
+   "chassis": "chassis595",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8903,
+     0.8836,
+     0.9965,
+     0.9893
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_595_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Triumph_Trident-660-2021_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis595/textures/livery595_001_d"
+    },
+    {
+     "row": "CH_Triumph_Trident-660-2021_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis595/textures/livery595_002_d"
+    },
+    {
+     "row": "CH_Triumph_Trident-660-2021_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis595/textures/livery595_003_d"
+    }
+   ]
+  },
+  "Vyrus_986-M2-Stradale-2017": {
+   "chassis": "chassis641",
+   "verified": false,
+   "qa": "no_plate_found: no plate-like part",
+   "plate": null,
+   "liveries": [
+    {
+     "row": "CH_Vyrus_986-M2-Stradale-2017_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis641/textures/livery641_001_d"
+    }
+   ]
+  },
+  "Vyrus_Alyen-2020": {
+   "chassis": "chassis645",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0411,
+     0.7716,
+     0.1553,
+     0.8859
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_645_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Vyrus_Alyen-2020_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis645/textures/livery645_001_d"
+    }
+   ]
+  },
+  "Yamaha_FZ-1-N-2009": {
+   "chassis": "chassis602",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0294,
+     0.5667,
+     0.1508,
+     0.6881
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_602_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_FZ-1-N-2009_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis602/textures/livery602_001_d"
+    },
+    {
+     "row": "CH_Yamaha_FZ-1-N-2009_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis602/textures/livery602_002_d"
+    },
+    {
+     "row": "CH_Yamaha_FZ-1-N-2009_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis602/textures/livery602_003_d"
+    }
+   ]
+  },
+  "Yamaha_FZ-750-1985": {
+   "chassis": "chassis630",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8172,
+     0.1703,
+     0.9126,
+     0.266
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_630_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_FZ-750-1985_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis630/textures/livery630_001_d"
+    },
+    {
+     "row": "CH_Yamaha_FZ-750-1985_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis630/textures/livery630_002_d"
+    }
+   ]
+  },
+  "Yamaha_FZR-750-R-OW-01-1989": {
+   "chassis": "chassis600",
+   "verified": false,
+   "qa": "wrong_part: black bar",
+   "plate": {
+    "uv": [
+     0.6422,
+     0.4583,
+     0.7289,
+     0.5448
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_600_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_FZR-750-R-OW-01-1989_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis600/textures/livery600_001_d"
+    }
+   ]
+  },
+  "Yamaha_MT07-2020": {
+   "chassis": "chassis660",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.2604,
+     0.6738,
+     0.3473,
+     0.7596
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_660_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_MT07-2020_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis660/textures/livery660_001_d"
+    }
+   ]
+  },
+  "Yamaha_MT09-2020": {
+   "chassis": "chassis661",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.0122,
+     0.6475,
+     0.0975,
+     0.7328
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_661_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_MT09-2020_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis661/textures/livery661_001_d"
+    }
+   ]
+  },
+  "Yamaha_MT10-ABS-2020": {
+   "chassis": "chassis606",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.5529,
+     0.0897,
+     0.6476,
+     0.1843
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_606_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_MT10-ABS-2020_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis606/textures/livery606_001_d"
+    },
+    {
+     "row": "CH_Yamaha_MT10-ABS-2020_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis606/textures/livery606_002_d"
+    },
+    {
+     "row": "CH_Yamaha_MT10-ABS-2020_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis606/textures/livery606_003_d"
+    }
+   ]
+  },
+  "Yamaha_RD-500LC-1985": {
+   "chassis": "chassis607",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.7924,
+     0.0738,
+     0.9072,
+     0.1886
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_607_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_RD-500LC-1985_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis607/textures/livery607_001_d"
+    }
+   ]
+  },
+  "Yamaha_TZR-250-R-1994": {
+   "chassis": "chassis610",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.9048,
+     0.9185,
+     0.9844,
+     0.998
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_610_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_TZR-250-R-1994_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis610/textures/livery610_001_d"
+    },
+    {
+     "row": "CH_Yamaha_TZR-250-R-1994_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis610/textures/livery610_002_d"
+    }
+   ]
+  },
+  "Yamaha_XJR1300-2006": {
+   "chassis": "chassis612",
+   "verified": false,
+   "qa": "no_plate_found: no plate-like part",
+   "plate": null,
+   "liveries": [
+    {
+     "row": "CH_Yamaha_XJR1300-2006_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis612/textures/livery612_001_d"
+    },
+    {
+     "row": "CH_Yamaha_XJR1300-2006_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis612/textures/livery612_002_d"
+    }
+   ]
+  },
+  "Yamaha_YZF-R1-1998": {
+   "chassis": "chassis615",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.3603,
+     0.8208,
+     0.4553,
+     0.9158
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_615_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_YZF-R1-1998_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis615/textures/livery615_001_d"
+    },
+    {
+     "row": "CH_Yamaha_YZF-R1-1998_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis615/textures/livery615_002_d"
+    }
+   ]
+  },
+  "Yamaha_YZF-R1-2004": {
+   "chassis": "chassis605",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8919,
+     0.8896,
+     0.9955,
+     0.9932
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_605_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_YZF-R1-2004_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis605/textures/livery605_001_d"
+    },
+    {
+     "row": "CH_Yamaha_YZF-R1-2004_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis605/textures/livery605_002_d"
+    },
+    {
+     "row": "CH_Yamaha_YZF-R1-2004_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis605/textures/livery605_003_d"
+    }
+   ]
+  },
+  "Yamaha_YZF-R1-2008": {
+   "chassis": "chassis637",
+   "verified": false,
+   "qa": "wrong_part: mechanics candidate checked: not a plate",
+   "plate": {
+    "uv": [
+     0.1606,
+     0.0814,
+     0.2897,
+     0.2105
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_mechanics637_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_YZF-R1-2008_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis637/textures/livery637_001_d"
+    },
+    {
+     "row": "CH_Yamaha_YZF-R1-2008_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis637/textures/livery637_002_d"
+    },
+    {
+     "row": "CH_Yamaha_YZF-R1-2008_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis637/textures/livery637_003_d"
+    }
+   ]
+  },
+  "Yamaha_YZF-R1-2014": {
+   "chassis": "chassis617",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.6511,
+     0.8977,
+     0.7519,
+     0.9985
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_617_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_YZF-R1-2014_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis617/textures/livery617_001_d"
+    },
+    {
+     "row": "CH_Yamaha_YZF-R1-2014_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis617/textures/livery617_002_d"
+    },
+    {
+     "row": "CH_Yamaha_YZF-R1-2014_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis617/textures/livery617_003_d"
+    }
+   ]
+  },
+  "Yamaha_YZF-R1-2019": {
+   "chassis": "chassis622",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.7331,
+     0.92,
+     0.8096,
+     0.9966
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_622_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_YZF-R1-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis622/textures/livery622_001_d"
+    },
+    {
+     "row": "CH_Yamaha_YZF-R1-2019_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis622/textures/livery622_002_d"
+    }
+   ]
+  },
+  "Yamaha_YZF-R1-2020": {
+   "chassis": "chassis618",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.591,
+     0.004,
+     0.6865,
+     0.0991
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_618_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_YZF-R1-2020_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis618/textures/livery618_001_d"
+    },
+    {
+     "row": "CH_Yamaha_YZF-R1-2020_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis618/textures/livery618_002_d"
+    }
+   ]
+  },
+  "Yamaha_YZF-R1M-2020": {
+   "chassis": "chassis625",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.424,
+     0.003,
+     0.5147,
+     0.0933
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_625_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_YZF-R1M-2020_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis625/textures/livery625_001_d"
+    }
+   ]
+  },
+  "Yamaha_YZF-R6-2002": {
+   "chassis": "chassis643",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.4399,
+     0.051,
+     0.5042,
+     0.1153
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_643_001"
+    ],
+    "confidence": 0.9
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_YZF-R6-2002_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis643/textures/livery643_001_d"
+    },
+    {
+     "row": "CH_Yamaha_YZF-R6-2002_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis643/textures/livery643_002_d"
+    }
+   ]
+  },
+  "Yamaha_YZF-R6-2015": {
+   "chassis": "chassis624",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.8279,
+     0.7793,
+     0.9341,
+     0.8851
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_624_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_YZF-R6-2015_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis624/textures/livery624_001_d"
+    },
+    {
+     "row": "CH_Yamaha_YZF-R6-2015_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis624/textures/livery624_002_d"
+    },
+    {
+     "row": "CH_Yamaha_YZF-R6-2015_Livery-03",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis624/textures/livery624_003_d"
+    }
+   ]
+  },
+  "Yamaha_YZF-R6-2019": {
+   "chassis": "chassis638",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.5869,
+     0.1606,
+     0.6869,
+     0.2606
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_638_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_YZF-R6-2019_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis638/textures/livery638_001_d"
+    },
+    {
+     "row": "CH_Yamaha_YZF-R6-2019_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis638/textures/livery638_002_d"
+    }
+   ]
+  },
+  "Yamaha_YZF-R7-1998": {
+   "chassis": "chassis626",
+   "verified": true,
+   "qa": "ok",
+   "plate": {
+    "uv": [
+     0.1143,
+     0.7235,
+     0.1899,
+     0.7991
+    ],
+    "rotate_cw": 0,
+    "mirrored": false,
+    "material": [
+     "mat_livery_0_626_001"
+    ],
+    "confidence": 1.0
+   },
+   "liveries": [
+    {
+     "row": "CH_Yamaha_YZF-R7-1998_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis626/textures/livery626_001_d"
+    }
+   ]
+  },
+  "Yamaha_YZF-R7-2022": {
+   "chassis": "chassis665",
+   "verified": false,
+   "qa": "no_plate_found: no plate-like part",
+   "plate": null,
+   "liveries": [
+    {
+     "row": "CH_Yamaha_YZF-R7-2022_Livery-01",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis665/textures/livery665_001_d"
+    },
+    {
+     "row": "CH_Yamaha_YZF-R7-2022_Livery-02",
+     "texture": "ride5/Content/assets/graphics/vehicles/bikes/Chassis/chassis665/textures/livery665_002_d"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,5 @@
+{
+  "ddstools": "C:\path\to\UE4-DDS-Tools",
+  "repak": "C:\path\to\repak.exe",
+  "_note": "Only for running from source: copy to config.json (git-ignored) or set R5PLATES_DDSTOOLS / R5PLATES_REPAK. The packaged exe ignores this file."
+}

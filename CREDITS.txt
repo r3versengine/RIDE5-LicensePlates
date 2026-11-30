@@ -1,0 +1,30 @@
+RIDE 5 License Plates - credits and third-party components
+==========================================================
+
+Unofficial fan tool. Not affiliated with or endorsed by Milestone S.r.l.
+RIDE 5 and all game assets are the property of their owners. This package contains
+NO game files: the tool reads your own installed copy of the game on your PC.
+
+Bundled third-party components (licence texts in the "licenses" folder):
+
+- repak 0.2.3 (bin\repak.exe)  - Truman Kilen, spuds - MIT
+  https://github.com/trumank/repak                            -> licenses\repak-LICENSE.txt
+- texconv / DirectXTex (inside texconv.dll) - Microsoft Corporation - MIT
+  https://github.com/microsoft/DirectXTex                     -> licenses\DirectXTex-LICENSE.txt
+- Texconv-Custom-DLL (texconv.dll) - matyalatte - MIT
+  https://github.com/matyalatte/Texconv-Custom-DLL           -> licenses\Texconv-Custom-DLL-LICENSE.txt
+- UE4-DDS-Tools 0.6.1 (.uasset texture reading/writing code) - matyalatte - MIT
+  https://github.com/matyalatte/UE4-DDS-Tools                 -> licenses\UE4-DDS-Tools-LICENSE.txt
+- Python 3.13 runtime - Python Software Foundation - PSF License
+  (the same file also covers the bundled bzip2, libffi and the Microsoft Visual C++ runtime terms)
+                                                              -> licenses\Python-LICENSE.txt
+- Tcl/Tk 8.6 (window toolkit used by tkinter) - Tcl/Tk license (BSD-style)
+                                                              -> licenses\Tcl-Tk-LICENSE.txt
+- zlib 1.3.1 (zlib1.dll) - Jean-loup Gailly, Mark Adler - zlib license
+                                                              -> licenses\zlib-LICENSE.txt
+- Microsoft Visual C++ runtime (VCRUNTIME140*.dll, MSVCP140.dll, VCOMP140.DLL = OpenMP for texconv.dll) -
+  Microsoft Corporation - redistributable runtime, see the "Microsoft Distributable Code" terms in licenses\Python-LICENSE.txt
+- PyInstaller (bootloader that starts the exe) - GPL 2.0 with the bootloader exception, which allows
+  distributing the bundled program under its own terms        -> licenses\PyInstaller-COPYING.txt
+
+Example plate images are NOT included in this package.

@@ -1,0 +1,8 @@
+# Exact build environment of the 1.2.0 release (Python 3.13.14 x64)
+altgraph==0.17.5
+packaging==26.4
+pefile==2024.8.26
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.10
+pywin32-ctypes==0.2.3
+setuptools==84.2.1

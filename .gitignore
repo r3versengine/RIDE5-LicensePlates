@@ -1,0 +1,16 @@
+# build output
+dist/
+build/
+*.pak
+*.zip
+# build inputs you download yourself (see BUILD.md)
+.venv/
+third_party/
+# runtime / local
+tools/r5plates/config.json
+tools/r5plates/settings.json
+tools/r5plates/logs/
+tools/r5plates/cache/
+test_out/
+__pycache__/
+*.pyc
